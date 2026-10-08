@@ -1,2 +1,7 @@
+# Device info
 ro.product.odm.model=CPH2655
 ro.product.odm.name=CPH2655
+
+# Key attestation
+ro.product.model_for_attestation=CPH2655
+ro.product.name_for_attestation=CPH2655

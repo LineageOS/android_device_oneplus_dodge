@@ -1,4 +1,9 @@
+# Device info
 ro.product.odm.model=CPH2649
 ro.product.odm.name=CPH2649IN
 ro.vendor.oplus.regionmark=IN
 ro.vendor.oplus.radio.sar_regionmark=IN
+
+# Key attestation
+ro.product.model_for_attestation=CPH2649
+ro.product.name_for_attestation=CPH2649IN
