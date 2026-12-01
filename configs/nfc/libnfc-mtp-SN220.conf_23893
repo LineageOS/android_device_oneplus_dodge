@@ -24,6 +24,12 @@ NXP_NFC_DEV_NODE="/dev/nq-nci"
 MIFARE_READER_ENABLE=0x01
 
 ###############################################################################
+#Reset Configuration in Broadcast Poll Command
+#In the following configuration, the last byte (0x01) is used to determine
+#whether a reset is required after executing the broadcast poll command:
+NXP_BROADCAST_POLL_CMD={2F, 0C, 08, 09, 01, 28, 02, 0A, 65, 01, 01}
+
+###############################################################################
 # File name for Firmware
 NXP_FW_NAME="libsn100u_fw.so"
 
@@ -555,7 +561,7 @@ NXP_RF_CONF_BLK_14={
 #add 2021-11-15:A1,   13,   01,   32 -- By default in FW it was set to 2ms, but we found out that it needs to be increased to 5ms (32=3*16+2)
 ##This config defines a guard time between Mailbox deactivation and activation that is needed to overcome a Race-condition in the JCOP Mailbox activation when a previous deactivation is not fully completed.
 #A1, 98, 01, 11 :use GPIO3 notify host about VBAT drop event
-NXP_CORE_CONF_EXTN={20, 02, 7B, 10,
+NXP_CORE_CONF_EXTN={20, 02, 76, 0F,
     A0, 09, 02, E8, 03,
     A1, 34, 01, 04,
     A0, 07, 01, 01,
@@ -570,8 +576,7 @@ NXP_CORE_CONF_EXTN={20, 02, 7B, 10,
     A0, 11, 07, 04, 80, 32, 01, C8, 00, 00,
         A0, 85, 04, 78, 88, AA, 2C,
         A0, 28, 26, 00, 00, 00, 00, FB, 50, 00, 00, B0, FF, 00, A0, 00, 00, 60, FF, 00, F0, 00, 00, 10, FF, 00, 40, 01, 00, C0, FE, 00, D0, 01, 00, 08, 02, 00, F8, FD, 00,
-        A1, 48, 0A, 00, 00, 04, 10, 03, 03, 4C, 04, C8, 00,
-        A1, 4A, 02, 65, 6D
+        A1, 48, 0A, 00, 00, 04, 10, 03, 03, 4C, 04, C8, 00
 }
 #       A0, B8, 01, 01, //enable apdu logging
 #       A0, 1D, 01, 11, //enable L1 and L2 Lx_debug 
