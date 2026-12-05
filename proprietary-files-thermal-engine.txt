@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus 13 (CPH2653_17.0.0.102(EX01)).
+## are from OnePlus 13 (CPH2653_17.0.1.202(EX01)).
 
 # Thermal engine
 odm/etc/temperature_profile/sys_thermal_control_config.xml
