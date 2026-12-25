@@ -22,9 +22,9 @@ PRODUCT_MODEL := CPH2653
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi_64-user 17 CP2A.260605.016 1794230563516 release-keys" \
-    BuildFingerprint=OnePlus/CPH2653EEA/OP5D55L1:17/CP2A.260605.016/V.R4T3.3c2f68a-1536804-1545cf6:user/release-keys \
-    BuildSystemFingerprint="qti/qssi_64/qssi_64:17/CP2A.260605.016/1794230563516:user/release-keys" \
+    BuildDesc="qssi_64-user 17 CP2A.260605.016 1796714816184 release-keys" \
+    BuildFingerprint=OnePlus/CPH2653EEA/OP5D55L1:17/CP2A.260605.016/V.R4T3.456e089-1df6ee4-1df6c34:user/release-keys \
+    BuildSystemFingerprint="qti/qssi_64/qssi_64:17/CP2A.260605.016/1796714816184:user/release-keys" \
     DeviceName=OP5D55L1 \
     DeviceProduct=CPH2653 \
     SystemDevice=OP5D55L1 \
