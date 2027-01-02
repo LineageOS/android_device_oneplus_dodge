@@ -69,6 +69,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so',
     ): blob_fixup()
         .replace_needed('android.hardware.graphics.allocator-V1-ndk.so', 'android.hardware.graphics.allocator-V2-ndk.so'),
+    'vendor/lib64/camera/components/com.qti.node.fd.so': blob_fixup()
+        .sig_replace('E0 03 13 AA E1 03 14 2A ?? ?? ?? 97 20 00 80 52', 'E0 03 13 AA E1 03 14 2A 1F 20 03 D5 20 00 80 52'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
